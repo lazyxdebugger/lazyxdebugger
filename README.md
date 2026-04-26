@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey there!! I'm Sejal🙋‍♀️
+**`cybersecurity student`**
 
-<!--
-**lazyxdebugger/lazyxdebugger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+## ABOUT ME
+- I am currently studying cybersecurity.
+- Trying my best to be a great penetration tester.
+- Interested in systems, networks, and security fundamentals.
+- Always learning and improving step by step.
+- Exploring different areas in cybersecurity.
+---
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/sejal-dubey-19b4a8398">
+  <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="40">
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+  
+
+## PROJECTS
+
+---
+
+## LANGUAGES
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,java,c)](https://skillicons.dev)
+
+- DBMS/RDBMS
+- DSA
+- KALI LINUX
+
+

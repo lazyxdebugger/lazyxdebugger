@@ -18,7 +18,10 @@
   
 
 ## PROJECTS
-- port scanner project 
+- port scanner project
+- simple password checker and generator
+- keyboard Activity Analyzer(keylogger)
+- Backdoor Access
 ---
 
 ## LANGUAGES
@@ -27,5 +30,8 @@
 - DBMS/RDBMS
 - DSA
 - KALI LINUX
+- ETHICAL HACKING
+- NETWORKING
+- 
 
 
